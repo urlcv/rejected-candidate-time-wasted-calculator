@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/rejected-candidate-time-wasted-calculator",
+    "description": "Calculate how much time job seekers waste on applications that never progress. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["job-search", "applications", "time-wasted", "rejection", "ghosting", "calculator", "career"],
+    "homepage": "https://urlcv.com/tools/rejected-candidate-time-wasted-calculator",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\RejectedCandidateTimeWastedCalculator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\RejectedCandidateTimeWastedCalculator\\Laravel\\RejectedCandidateTimeWastedCalculatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
